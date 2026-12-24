@@ -6,7 +6,7 @@
 # for i in range(3, len(freq_values)):
 #     print(freq_values[i])
 #     deletions += freq_values[i]
-from collections import Counter
-s = "aaaabbcsdekdddn"
-freq = Counter(s)
-print(freq)
+import math
+class Solution:
+    def bulbSwitch(self, n: int) -> int:
+        return int(math.sqrt(n))
